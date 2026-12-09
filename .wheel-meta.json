@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1153,
+  "structure": "umbrella",
+  "slug": "mytoowoomba-com-106",
+  "project": "business-directory-toowoomba-questions-to-ask-52ed7e9d8971a7b3c",
+  "parent_t1_ref": "mytoowoomba-com-152",
+  "node_role": "feeder",
+  "money_target": "mytoowoomba.com.au",
+  "primary_kw": "business directory toowoomba questions to ask",
+  "intended_url": "http://business-directory-toowoomba-questions-to-ask-52ed7e9d8971a7b3c.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "58436669e7f9d30c",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/business-directory-toowoomba-cost-guide-09ea2deb965c0386fb96c4a/",
+      "anchor": "business directory toowoomba cost guide explained",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
